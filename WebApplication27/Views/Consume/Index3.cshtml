@@ -1,0 +1,26 @@
+﻿<html>
+<h1>Web API-Delete</h1>
+<body>
+    <form>
+        Existing EmpId:<input type="text" id="txt1" /><br />
+        <input type="submit" id="button1" value="Delete" />
+        <div id="div1"></div>
+    </form>
+    <script src="~/Scripts/jquery-3.7.0.js"></script>
+    <script>
+        $("#button1").click(fun1);
+        function fun1(event) {
+            event.preventDefault();
+            $.ajax({ url: "/api/Employee?eno="+$("#txt1").val(), type: "Delete",  success: fun2, error: fun3 });
+        }
+        function fun2(response)
+        {
+            $("#div1").html(response);
+        }
+        function fun3(xhr)
+        {
+            alert(xhr.responseText);
+        }
+    </script>
+</body>
+</html>

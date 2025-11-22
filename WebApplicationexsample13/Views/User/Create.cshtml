@@ -1,0 +1,53 @@
+﻿@model WebApplicationexsample13.Models.UserModel
+@{
+    ViewBag.Title = "Create";
+}
+
+<h2>Create</h2>
+@using(Html.BeginForm())
+            {
+                <table>
+                    <tr>
+                        <td>@Html.LabelFor(e => e.username)</td>
+                        <td>@Html.EditorFor(e => e.username)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e => e.password)</td>
+                        <td>@Html.PasswordFor(e => e.password)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e => e.confirmpassword)</td>
+                        <td>@Html.PasswordFor(e => e.confirmpassword)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e => e.city)</td>
+                        <td>@Html.DropDownListFor(e => e.city, new List <SelectListItem>()
+                            {
+                            new SelectListItem(){Text="west godavari",Value="west godavari",Selected=true},
+                            new SelectListItem(){Text="vizag",Value="vizag"},
+                            new SelectListItem(){Text="Guntur",Value="Guntur"},
+                            new SelectListItem(){Text="Vijayawada",Value="Vijayawada"}
+                            })
+                        </td>
+                    </tr>
+                     <tr>
+                        <td> @Html.LabelFor(e=>e.Gender)</td>
+                        <td>
+                            @Html.RadioButtonFor(e=>e.Gender,"male")male
+                            @Html.RadioButtonFor(e=>e.Gender,"female")female
+                        </td>
+                    </tr>
+                    <tr>
+                        <td> @Html.LabelFor(e=>e.Hobbies)</td>
+                        <td>
+                            @Html.CheckBoxFor(e=>e.Chat, false)Chat
+                            @Html.CheckBoxFor(e=>e.Movies, false)Movies
+                            @Html.CheckBoxFor(e=>e.sports, false)sports
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="save" /></td>
+                    </tr>
+                </table>
+            }
+

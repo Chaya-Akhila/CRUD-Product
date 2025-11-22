@@ -1,0 +1,37 @@
+﻿@model empcrud.Models.EmpModel
+
+<h2>DeleteeEmployee</h2>
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.EmpId)</td>
+        <td>@Html.EditorFor(e => e.EmpId)</td>
+        <td>@Html.ValidationMessageFor(e => e.EmpId)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Name)</td>
+        <td>@Html.EditorFor(e => e.Name)</td>
+        <td>@Html.ValidationMessageFor(e => e.Name)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Password)</td>
+        <td>@Html.PasswordFor(e => e.Password)</td>
+        <td>@Html.ValidationMessageFor(e => e.Password)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.City)</td>
+        <td>@Html.EditorFor(e => e.City)</td>
+        <td>@Html.ValidationMessageFor(e => e.City)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Address)</td>
+        <td>@Html.EditorFor(e => e.Address)</td>
+        <td>@Html.ValidationMessageFor(e => e.Address)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Create" /></td>
+    </tr>
+</table>}
+<span>@ViewBag.Msg</span>

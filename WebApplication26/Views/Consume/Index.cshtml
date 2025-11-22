@@ -1,0 +1,29 @@
+﻿<html>
+<body>
+    <h1>Web Api-Get</h1>
+    <form>
+        <input type="button" id="button1" value="Get data" />
+        <table id="table1" border="1"></table>
+    </form>
+    <script src="~/Scripts/jquery-3.7.0.js"></script>
+    <script>
+        $("#button1").click(fun1);
+        function fun1()
+        {
+            $.ajax({ url: "/api/Employee", type: "GET", success: fun2, error: fun3 });
+        }
+        function fun2(response)
+        {
+            $("#table1").html("<tr><th>EmpId</th><th>EmpName</th><th>salary</th></tr>");
+            for (var i = 0; i < response.length; i++)
+            {
+                $("#table1").append("<tr><td>" + response[i].EmpId + "</td><td>" + response[i].EmpName + "</td><td>" + response[i].salary + "</td></tr>");
+            }
+        }
+        function fun3(xhr)
+        {
+            alert(xhr.responseText);
+        }
+    </script>
+</body>
+</html>

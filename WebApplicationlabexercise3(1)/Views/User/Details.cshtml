@@ -1,0 +1,31 @@
+﻿@model WebApplicationlabexercise31.Models.ClsInfo
+@{
+    ViewBag.Title = "Details";
+}
+7666666666666666666666666666666666666666
+<h2>Details</h2>
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.Label("Enter firstname")</td>
+        <td>@Html.EditorFor(e => e.Firstname)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Enter Lastname")</td>
+        <td>@Html.EditorFor(e => e.Lastname)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Fullname")</td>
+        <td>
+            @if(!string.IsNullOrEmpty(Model?.Fullname))
+                { b
+                    @:Welcome @Html.DisplayFor(e=>e.Fullname)
+                }
+        </td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="save" /></td>
+    </tr>
+</table>
+}

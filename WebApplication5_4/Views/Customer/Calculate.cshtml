@@ -1,0 +1,36 @@
+﻿@model WebApplication5_4.Models.CustModel
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td><label>Enter Customer Name</label></td>
+        <td>@Html.EditorFor(e => e.CustomerName)</td>
+    </tr>
+    <tr>
+        <td><label>Enter Current Balance</label></td>
+        <td>@Html.EditorFor(e => e.CurrentBalance)</td>
+    </tr>
+    <tr>
+        <td><label>Enter Transaction Amount</label></td>
+        <td>@Html.EditorFor(e => e.TransactionAmount)</td>
+    </tr>
+    <tr>
+        <td><label>Select Transaction Mode</label></td>
+        <td>
+            @Html.DropDownListFor(e => e.TransactionMode, new List<SelectListItem>()
+   {
+           new SelectListItem(){Text="Deposit" ,Value="Deposit", Selected=true},
+           new SelectListItem(){Text="Withdraw" ,Value="Withdraw" },
+
+       })
+        </td>
+    </tr>
+    <tr>
+        <td><label>Net Balance is:</label></td>
+        <td>@Html.DisplayFor(e => e.NetBalance)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Calculate" /></td>
+    </tr>
+</table>}

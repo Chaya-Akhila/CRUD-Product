@@ -1,0 +1,2 @@
+D:\asp.net\WebApplicationExample15\obj\Debug\WebApplicationExample15.csproj.AssemblyReference.cache
+D:\asp.net\WebApplicationExample15\obj\Debug\WebApplicationExample15.csproj.CoreCompileInputs.cache

@@ -1,0 +1,46 @@
+﻿@model WebApplication5_1.Models.CustomerModel
+
+<h2>Electricity Bill Calculator</h2>
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td><label>Enter Customer Name</label></td>
+        <td>@Html.EditorFor(e => e.CustomerName)</td>
+    </tr>
+    <tr>
+        <td><label>Enter Starting Reading Number:</label></td>
+        <td>@Html.EditorFor(e => e.SRNumber)</td>
+    </tr>
+
+    <tr>
+        <td><label>Enter Ending Reading Number:</label></td>
+        <td>@Html.EditorFor(e => e.ERNumber)</td>
+    </tr>
+
+    <tr>
+        <td><label>Select Slab Type:</label></td>
+        <td>
+            @Html.RadioButtonFor(e => e.SlabType, "Industry") Industry (₹5/unit) <br />
+            @Html.RadioButtonFor(e => e.SlabType, "Commercial") Commercial Complex (₹4/unit) <br />
+            @Html.RadioButtonFor(e => e.SlabType, "Residence") Residence (₹3/unit)
+        </td>
+    </tr>
+
+    <tr>
+        <td><label>No. of Units:</label></td>
+        <td>@Html.DisplayFor(e => e.Units)</td>
+    </tr>
+
+    <tr>
+        <td><label>Total Bill:</label></td>
+        <td>@Html.DisplayFor(e => e.TotalBill)</td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="submit" value="Calculate Bill" />
+        </td>
+    </tr>
+</table>}

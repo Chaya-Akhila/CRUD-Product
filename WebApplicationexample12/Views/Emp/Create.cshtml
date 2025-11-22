@@ -1,0 +1,47 @@
+﻿@model WebApplicationexample12.Models.EmpModel
+@{
+    ViewBag.Title = "Create";
+}
+
+<h2>Create</h2>
+@using(Html.BeginForm())
+            {
+                <table>
+                    <tr>
+                        <td>@Html.Label("Employee no")</td>
+                        <td>@Html.EditorFor(m => m.eno)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Employee name")</td>
+                        <td>@Html.EditorFor(m=> m.ename)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Basic")</td>
+                        <td>@Html.EditorFor(m=>m.basic)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Da")</td>
+                        <td>@Html.EditorFor(m=>m.da)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Hra")</td>
+                        <td>@Html.EditorFor(m=>m.hra)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Dedc")</td>
+                        <td>@Html.EditorFor(m=>m.dedc)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("gross")</td>
+                        <td>@Html.DisplayFor(m=>m.gross)</td>
+                    </tr>
+                     <tr>
+                        <td>@Html.Label("Net")</td>
+                        <td>@Html.DisplayFor(m=>m.net)</td>
+                    </tr>
+                     <tr>
+                        <td><input type="submit" value="show" /></td>
+                    </tr>
+                </table>
+            }
+

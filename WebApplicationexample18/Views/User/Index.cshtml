@@ -1,0 +1,104 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+}
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Fortune</title>
+    <!-- SET: FAVICON -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico" />
+    <meta name="viewport" content="width=xxx" />
+    <!-- END: FAVICON -->
+    <!-- SET: STYLESHEET -->
+    <link href="~/Content/Style.css" rel="stylesheet" type="text/css" media="all" />
+    <!-- END: STYLESHEET -->
+    <!-- SET: SCRIPTS -->
+    <script type="text/javascript"></script>
+    <!-- END: SCRIPTS -->
+</head>
+<body>
+    <!-- wrapper starts -->
+    <div class="wrapper">
+        <!-- Header Starts -->
+        <div class="container">
+            <div class="header">
+                <div class="logo"><img src="https://sathyatech.com/wp-content/uploads/2023/10/sathya_technolologies_Logo.png" height="50" width="60" />Sathya Technologies</div>
+                <div id="nav">
+                    <ul>
+                        <li>@Html.ActionLink("HOME", "Index")</li>
+                        <li>@Html.ActionLink("COURSES", "courses")</li>
+                        <li>@Html.ActionLink("LOCATION", "Location")</li>
+                        <li>@Html.ActionLink("Contact", "Contact")</li>
+
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <!-- Header ends -->
+            <!-- Banner Starts -->
+            <div class="content">
+                <div class="banner"> <img src="~/Content/images/sathyaimg.jpg" width="978" height="301" alt="img" /> </div>
+                <div class="types">
+                    <ul>
+                        <li>
+                            <span class="type1">About us</span>
+                            <p>
+                                Sathya Technologies, one of the top software training institutes in Hyderabad, with more than 20 years of experience in the field
+
+                                Unlock your career with the best software training institute in Hyderabad! Our courses are all industry-leading, led by expert mentors with personalized guidance on how to successfully meet career goals.
+
+                            </p>
+                            <a href="#">Read more</a>
+                        </li>
+                        <li>
+                            <span class="type2">Our services</span>
+                            <p>
+                                At Sathya Technologies, we offer Classroom Training with state-of-the-art facilities for in-person learning, along with Project Support Training to assist teams on complex projects and ensure timely, high-quality delivery.
+                                With Flexible Timings, you can learn anytime, anywhere, guided by Highly Qualified Trainers having over 10 years of industry expertise.
+                                Our Corporate Training programs further empower employees with hands-on skills in the latest technologies, enabling quicker onboarding and efficient project execution.
+                            </p>
+                            <a href="#">Read more</a>
+                        </li>
+                        <li class="pad_last">
+                            <span class="type3">Why choose us?</span>
+                            <p>Sathya Technologies is a good choice for IT training due to its comprehensive curriculum, experienced faculty, and focus on practical, job-ready skills. They offer a wide range of courses, including Full Stack Development, Cloud Computing, Data Science, and more, with options for both online and classroom-based learning. The institute also provides placement assistance, helping students secure job opportunities in top companies. .</p>
+                            <a href="#">Read more</a>
+                        </li>
+                    </ul>
+                    <div class="clear"></div>
+                </div>
+            </div>
+            <!-- Banner End -->
+            <!-- FOOTER Starts -->
+            <div class="footer">
+                <div class="footer_continer">
+                    <div class="footer_top">
+                        <div class="footer_nav">
+                            <ul>
+                                <li>@Html.ActionLink("HOME", "Index")</li>
+                                <li>@Html.ActionLink("COURSES", "Courses")</li>
+                                <li>@Html.ActionLink("LOCATION", "Location")</li>
+                                <li>@Html.ActionLink("CONTACT", "Contact")</li>
+                            </ul>
+                            <div class="clear"></div>
+                        </div>
+                        <div class="social"><a href="#" class="tw">Twitter</a> <a href="#" class="fb">Facebook</a></div>
+                        <div class="clear"></div>
+                    </div>
+                </div>
+                <div class="copy">
+                    <p>Copyright © 2013 WebsiteName. All rights reserved. Photos by <a href="http://www.freepixels.com" target="_blank" rel="nofollow">FreePixels</a>. Design by <a href="http://www.templategarden.com" target="_blank" rel="nofollow">TemplateGarden</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- FOOTER END -->
+    </div>
+    <!-- WARRPER END -->
+</body>
+</html>

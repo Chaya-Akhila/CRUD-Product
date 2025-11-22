@@ -1,0 +1,25 @@
+﻿@model example1.Models.LoginModel
+@{
+    ViewBag.Title = "Logincheck";
+}
+
+@using(Html.BeginForm())
+            {
+<table>
+    <tr>
+        <td>@Html.LabelFor(m => m.Username)</td>
+        <td>@Html.TextBoxFor(m => m.Username)</td>
+        <td>@Html.ValidationMessageFor(m => m.Username)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(m => m.passwpord)</td>
+        <td>@Html.TextBoxFor(m => m.passwpord)</td>
+        <td>@Html.ValidationMessageFor(m => m.passwpord)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Login" /></td>
+    </tr>
+</table>
+            }
+<span>@ViewBag.Message</span>
+

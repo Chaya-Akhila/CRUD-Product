@@ -1,0 +1,40 @@
+﻿
+@{
+    ViewBag.Title = "Create";
+}
+<h2>Registration form</h2>
+
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.Label("Fname: ")</td>
+            
+            <td>@Html.TextBox("fname: ")</td>
+        </tr>
+        
+        <tr>
+            <td>@Html.Label("Lname: ")</td>
+
+            <td>@Html.TextBox("lname: ")</td>
+            
+        </tr>
+        <tr>
+            <td>@Html.Label("Email: ")</td>
+
+            <td>@Html.TextBox("email: ")</td>
+        </tr>
+        <tr>
+            <td>@Html.Label("Phone: ")</td>
+
+            <td>@Html.TextBox("phone: ")</td>
+        </tr>
+      
+        <tr>
+            <td><input type="submit" value="save" /></td>
+        </tr>
+    </table>
+}
+
+
+

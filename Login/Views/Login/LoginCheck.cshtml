@@ -1,0 +1,29 @@
+﻿@model Login.Models.LoginModel
+
+
+<h2>Login</h2>
+
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.UserName)</td>
+            <td>@Html.EditorFor(e => e.UserName)</td>
+            <td>@Html.ValidationMessageFor(e => e.UserName)</td>
+        </tr>
+
+        <tr>
+            <td>@Html.LabelFor(e => e.Password)</td>
+            <td>@Html.EditorFor(e => e.Password)</td>
+            <td>@Html.ValidationMessageFor(e => e.Password)</td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="Login" /></td>
+        </tr>
+    </table>
+}
+
+
+
+
+

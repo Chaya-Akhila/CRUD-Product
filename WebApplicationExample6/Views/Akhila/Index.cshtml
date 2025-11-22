@@ -1,0 +1,70 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+
+
+}
+
+<html>
+   <head>
+     <style type="text/css">
+        body{
+            background:cyan;
+        }
+        h1{
+            text-align:center;
+            color:red;
+            background:yellow;
+        }
+        .even{
+            color:green;
+        }
+        .odd{
+            color:red;
+        }
+     </style>
+   </head>
+  <body>
+   @* <h1>Sathya Technologies</h1>
+    @for(int i=1;i<=10;i++)
+    {
+        if(i%2==0)
+                {
+                    <span class="even">@i</span>
+                }
+        else
+                {
+                    <span class="odd">@i</span>
+                }
+    } 
+       @{
+       int a=10,b=20;
+       int c=a+b;
+       }
+       @c
+  
+      @{ 
+          List<string> List = new List<string>();
+          List.Add("vanaja");
+          List.Add("Anusha");
+          List.Add("Akhila");
+      }
+      <ul>
+          @foreach(var item in List)
+            {
+                <li>@item</li>
+            }
+      </ul>
+       
+      @for(int i=1;i<=10;i++)
+            {
+             @:Akhila<br />
+            }
+       *@
+      @{ 
+          int sum = 100;
+      }
+      @(++sum)
+  </body>
+</html>
+

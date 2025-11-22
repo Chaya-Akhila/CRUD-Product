@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ENTITY_DBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="EMP">
+    <Key>
+      <PropertyRef Name="Eid" />
+    </Key>
+    <Property Name="Eid" Type="int" Nullable="false" />
+    <Property Name="Ename" Type="varchar" MaxLength="20" />
+    <Property Name="Job" Type="varchar" MaxLength="20" />
+    <Property Name="Salary" Type="money" />
+    <Property Name="deptno" Type="int" />
+  </EntityType>
+  <EntityContainer Name="ENTITY_DBModelStoreContainer">
+    <EntitySet Name="EMP" EntityType="Self.EMP" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,34 @@
+﻿@model WebApplication5_2.Models.EmpModel
+<h2>Salary</h2>
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td><label>Enter Employee Name</label></td>
+        <td>@Html.EditorFor(e => e.EmpName)</td>
+    </tr>
+    <tr>
+        <td><label>Select Designation</label></td>
+        <td>
+            @Html.DropDownListFor(e => e.Designation, new List<SelectListItem>()
+                   {
+                           new SelectListItem(){Text="Manager" ,Value="Manager", Selected=true},
+                           new SelectListItem(){Text="Analyst" ,Value="Analyst" },
+                           new SelectListItem(){Text="Clerk" ,Value="Clerk" }
+
+                       })
+    </td>
+</tr>
+<tr>
+    <td><label>Enter Basic Salary</label></td>
+    <td>@Html.EditorFor(e => e.BasicSalary)</td>
+</tr>
+<tr>
+    <td><label>Total Salary is:</label></td>
+    <td>@Html.DisplayFor(e => e.TotalSalary)</td>
+</tr>
+<tr>
+    <td><input type="submit" value="Calculate" /></td>
+</tr>
+</table>            }

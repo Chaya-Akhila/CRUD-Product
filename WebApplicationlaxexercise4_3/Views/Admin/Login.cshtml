@@ -1,0 +1,23 @@
+﻿@model WebApplicationlaxexercise4_3.Models.ClsInfo
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.Username)</td>
+        <td>@Html.TextBoxFor(e => e.Username)</td>
+        <td>@Html.ValidationMessageFor(e => e.Username)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Password)</td>
+        <td>@Html.PasswordFor(e => e.Password)</td>
+        <td>@Html.ValidationMessageFor(e => e.Password)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Login" /></td>
+    </tr>
+</table>}
+
+@if (ViewBag.Message != null)
+{
+<h3>@ViewBag.Message</h3>}

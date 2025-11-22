@@ -1,0 +1,47 @@
+﻿
+
+@using(Html.BeginForm())
+            {
+<table>
+    <tr>
+        <td>@Html.Label("username")</td>
+        <td>@Html.TextBox("uname")</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("password")</td>
+        <td>@Html.TextBox("pwd")</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("confirm password")</td>
+        <td>@Html.TextBox("cpwd")</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("state")</td>
+        <td>@Html.DropDownList("list1", new List<SelectListItem>()
+        {
+          new SelectListItem(){Text = "AP", Value = "AP", Selected= true},
+          new SelectListItem(){Text = "TS", Value = "TS"},
+          new SelectListItem(){Text = "TN", Value = "TN"}
+    })</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Gender")</td>
+        <td>
+            @Html.RadioButton("rb1", "male")Male
+            @Html.RadioButton("rb1", "Female")FeMale
+            </td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Hobbies")</td>
+        <td>@Html.CheckBox("cb1")chat
+            @Html.CheckBox("cb2")sports
+            @Html.CheckBox("cb3")movies</td>
+    </tr>
+    <tr>
+        <td>
+            <input type="submit" value="save" />
+        </td>
+    </tr>
+</table>
+            }
+

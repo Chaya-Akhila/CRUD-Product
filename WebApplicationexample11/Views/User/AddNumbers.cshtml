@@ -1,0 +1,26 @@
+﻿@{
+    ViewBag.Title = "AddNumbers";
+}
+@model WebApplicationexample11.Models.ClsInfo
+<h2>Create</h2>
+@using (Html.BeginForm())
+            {
+                <table>
+                    <tr>
+                        <td>@Html.Label("First value")</td>
+                        <td>@Html.EditorFor(e => e.a)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.Label("Second value")</td>
+                        <td>@Html.EditorFor(e => e.b)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.Label("Result")</td>
+                        <td>@Html.DisplayFor(e => e.c)</td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="show" /></td>
+                    </tr>
+                </table>
+            }
+

@@ -1,0 +1,43 @@
+﻿@model WebApplicationExample15.Models.UserModel
+
+@{
+ViewBag.Title = "Create";
+}
+
+@using (Html.BeginForm())
+
+{
+<table>
+    <tr>
+        <td>@Html. LabelFor(e => e.Username)</td>
+        <td>@Html .EditorFor(e => e.Username)</td>
+        <td>@Html. ValidationMessageFor(e => e.Username)</td>
+    </tr>
+    <tr>
+        <td>@Html. LabelFor(e => e.Password)</td>
+        <td>@Html. PasswordFor(e => e.Password)</td>
+        <td>@Html. ValidationMessageFor(e => e.Password)</td>
+    </tr>
+    <tr>
+        <td>@Html. LabelFor(e => e.ConfirmPassword)</td>
+        <td>@Html. PasswordFor(e => e.ConfirmPassword)</td>
+        <td>@Html. ValidationMessageFor(e => e.ConfirmPassword)</td>
+    </tr>
+    <tr>
+        <td>@Html. LabelFor(e => e.Email)</td>
+        <td>@Html. EditorFor(e => e.Email)</td>
+        <td>@Html. ValidationMessageFor(e => e.Email)</td>
+    </tr>
+
+    <tr>
+        <td>@Html .LabelFor(e => e.Phone)</td>
+        <td>@Html .EditorFor(e => e.Phone)</td>
+        <td>@Html .ValidationMessageFor(e => e.Phone)</td>
+    </tr>
+
+    <tr>
+        <td><input type="submit" value="Save" /></td>
+    </tr>
+
+</table>}
+

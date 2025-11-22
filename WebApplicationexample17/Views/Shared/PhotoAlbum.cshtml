@@ -1,0 +1,13 @@
+﻿@{ 
+    List<string> obj = new List<string>()
+    {
+        "~/Content/prabhas.jpg",
+        "~/Content/allu arjun.jpg",
+        "~/Content/NTR.jpg",
+        "~/Content/maheshbabu.jpg"
+    };
+}
+@foreach(var item in obj)
+            {
+                <img src="@Url.Content(item)" width="150" />
+            }

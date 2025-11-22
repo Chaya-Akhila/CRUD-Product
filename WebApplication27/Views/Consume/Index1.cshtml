@@ -1,0 +1,27 @@
+﻿<html>
+<body>
+    <h1> Wen Api-POST</h1>
+    <form>
+        EmpId:<input type="text" id="txt1" /><br />
+        EmpName:<input type="text" id="txt2" /><br />
+        salary:<input type="text" id="txt3" /><br />
+        <input type="button" id="button1" value="insert" />
+        <div id="div1"></div>
+    </form>
+    <script src="~/Scripts/jquery-3.7.0.js"></script>
+    <script>
+        $("#button1").click(fun1);
+        function fun1(event) {
+            event.preventDefault();
+            var mydata = { "EmpId": $("#txt1").val(), "EmpName": $("#txt2").val(), "salary": $("#txt3").val() };
+            $.ajax({ url: "/api/Employee", type: "Post", data: mydata, success: fun2, error: fun3 });
+        }
+        function fun2(response) {
+            $("#div1").html(response);
+        }
+        function fun3(xhr) {
+            alert(xhr.responseText);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+﻿@model example2.Models.RegisterModel
+@{
+    ViewBag.Title = "AddUser";
+}
+
+<h2>AddUser</h2>
+@using(Html.BeginForm())
+            {
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.Username)</td>
+        <td>@Html.EditorFor(e => e.Username)</td>
+        <td>@Html.ValidationMessageFor(e => e.Username)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.password)</td>
+        <td>@Html.PasswordFor(e => e.password)</td>
+        <td>@Html.ValidationMessageFor(e => e.password)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.cpassword)</td>
+        <td>@Html.PasswordFor(e => e.cpassword)</td>
+        <td>@Html.ValidationMessageFor(e => e.cpassword)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Email)</td>
+        <td>@Html.EditorFor(e => e.Email)</td>
+        <td>@Html.ValidationMessageFor(e => e.Email)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Phone)</td>
+        <td>@Html.EditorFor(e => e.Phone)</td>
+        <td>@Html.ValidationMessageFor(e => e.Phone)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="save" /></td>
+    </tr>
+</table>
+            }

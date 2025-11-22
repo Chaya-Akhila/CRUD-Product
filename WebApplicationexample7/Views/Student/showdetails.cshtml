@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "showdetails";
+}
+
+@Model List<web Applicationexample7.Models.student>
+    <table border="1">
+        <tr>
+            <th>student ID</th>
+            <th>student Name</th>
+            <th>Marks</th>
+        </tr>
+        @foreach(var s in Model)
+            {
+                <tr>
+                    <td>@s.sid</td>
+                    <td>@s.sname</td>
+                    <td>@s.marks</td>
+                </tr>
+            }
+    </table>
+

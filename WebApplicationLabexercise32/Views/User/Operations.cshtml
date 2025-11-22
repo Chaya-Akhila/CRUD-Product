@@ -1,0 +1,31 @@
+﻿@model WebApplicationLabexercise32.Models.ClsInfo
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.Label("First value")</td>
+        <td>@Html.EditorFor(e => e.a)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Second value")</td>
+        <td>@Html.EditorFor(e => e.b)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="sum" name="Operations" /></td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="sub" name="Operations" /></td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="mul" name="Operations" /></td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="div" name="Operations" /></td>
+    </tr>
+    <tr>
+        <td><label>Result:</label></td>
+        <td>@Html.DisplayFor(e => e.c)</td>
+    </tr>
+</table>
+}

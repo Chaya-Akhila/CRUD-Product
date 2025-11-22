@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="GHIBATCH_DBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Countries">
+    <Key>
+      <PropertyRef Name="CountryId" />
+    </Key>
+    <Property Name="CountryId" Type="int" Nullable="false" />
+    <Property Name="CountryName" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Users2">
+    <Key>
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="UserId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Username" Type="varchar" MaxLength="40" />
+    <Property Name="Password" Type="varchar" MaxLength="40" />
+    <Property Name="FirstName" Type="varchar" MaxLength="40" />
+    <Property Name="LastName" Type="varchar" MaxLength="40" />
+    <Property Name="Gender" Type="varchar" MaxLength="6" />
+    <Property Name="Phone" Type="varchar" MaxLength="20" />
+    <Property Name="Email" Type="varchar" MaxLength="50" />
+    <Property Name="Age" Type="int" />
+    <Property Name="State" Type="varchar" MaxLength="50" />
+    <Property Name="RecieveNewsLetters" Type="bit" />
+    <Property Name="Hobbies" Type="varchar" MaxLength="100" />
+    <Property Name="DateOfSubscription" Type="date" />
+    <Property Name="CountryId" Type="int" />
+    <Property Name="MartialStatus" Type="varchar" MaxLength="50" />
+    <Property Name="Address" Type="nvarchar" MaxLength="3000" />
+    <Property Name="RegistrationFee" Type="numeric" Precision="18" Scale="2" Nullable="false" />
+  </EntityType>
+  <Association Name="frkey">
+    <End Role="Countries" Type="Self.Countries" Multiplicity="0..1" />
+    <End Role="Users2" Type="Self.Users2" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Countries">
+        <PropertyRef Name="CountryId" />
+      </Principal>
+      <Dependent Role="Users2">
+        <PropertyRef Name="CountryId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="GHIBATCH_DBModelStoreContainer">
+    <EntitySet Name="Countries" EntityType="Self.Countries" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users2" EntityType="Self.Users2" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="frkey" Association="Self.frkey">
+      <End Role="Countries" EntitySet="Countries" />
+      <End Role="Users2" EntitySet="Users2" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

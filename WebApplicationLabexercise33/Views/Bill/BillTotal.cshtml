@@ -1,0 +1,33 @@
+﻿@model WebApplicationLabexercise33.Models.Cost
+@{
+    ViewBag.Title = "BillTotal";
+}
+@using(Html.BeginForm())
+            {
+<table>
+    <tr>
+        <td>@Html.Label("ItemNumber")</td>
+        <td>@Html.EditorFor(e => e.ItemNumber)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("ItemName")</td>
+        <td>@Html.EditorFor(e => e.ItemName)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Price")</td>
+        <td>@Html.EditorFor(e => e.Price)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Quantity")</td>
+        <td>@Html.EditorFor(e => e.Quantity)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("TotalAmount")</td>
+        <td>@Html.DisplayFor(e => e.TotalAmount)</td>
+    </tr>
+    <tr>
+        <td><input type="submit"value="TotalBill" /></td>
+    </tr>
+</table>
+            }
+

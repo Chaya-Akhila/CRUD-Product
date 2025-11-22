@@ -1,0 +1,37 @@
+﻿@model WebApplicationlabexercise4_5.Models.Course
+
+<h2>Courses</h2>
+
+@using (Html.BeginForm())
+{
+    <div>
+        <label>Enter Customer Name:</label>
+        @Html.TextBoxFor(e => e.Studentname)
+    </div>
+    <br />
+
+    <div>
+        <label>Select Courses:</label><br />
+        @Html.CheckBoxFor(e => e.C) C (₹750)<br />
+        @Html.CheckBoxFor(e => e.DotNet)DotNet(₹3000)<br />
+        @Html.CheckBoxFor(e => e.JAVA) JAVA (₹3000)<br />
+        @Html.CheckBoxFor(e => e.MVC) MVC (₹700)<br />
+    </div>
+    <br />
+
+    <div>
+        <label>Select Track:</label><br />
+        @Html.RadioButtonFor(e => e.Track, "Normal") Normal Track<br />
+        @Html.RadioButtonFor(e => e.Track, "Fast") Fast Track (₹50 per subject)<br />
+        @Html.RadioButtonFor(e => e.Track, "SuperFast") Super Fast Track (₹100 per subject)<br />
+    </div>
+    <br />
+
+    <div>
+        <label>Total Fees:</label>
+        @Html.DisplayFor(e => e.Totalfee)
+    </div>
+    <br />
+
+    <input type="submit" value="Submit" />
+}

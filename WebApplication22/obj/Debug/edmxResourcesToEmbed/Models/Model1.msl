@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="GHIBATCH_DBModelStoreContainer" CdmEntityContainer="GHIBATCH_DBEntities">
+    <EntitySetMapping Name="Empps">
+      <EntityTypeMapping TypeName="GHIBATCH_DBModel.Empp">
+        <MappingFragment StoreEntitySet="Empp">
+          <ScalarProperty Name="Eno" ColumnName="Eno" />
+          <ScalarProperty Name="Ename" ColumnName="Ename" />
+          <ScalarProperty Name="job" ColumnName="job" />
+          <ScalarProperty Name="salary" ColumnName="salary" />
+          <ScalarProperty Name="deptno" ColumnName="deptno" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

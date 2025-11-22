@@ -1,0 +1,45 @@
+﻿@model WebApplicationexample14.Models.Movie
+@{
+    ViewBag.Title = "Create";
+}
+
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.ID)</td>
+        <td>@Html.EditorFor(e => e.ID)</td>
+        <td>@Html.ValidationMessageFor(e => e.ID)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Title)</td>
+        <td>@Html.EditorFor(e => e.Title)</td>
+        <td>@Html.ValidationMessageFor(e => e.Title)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Releasedate)</td>
+        <td>@Html.EditorFor(e => e.Releasedate)</td>
+        <td>@Html.ValidationMessageFor(e => e.Releasedate)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Genre)</td>
+        <td>@Html.EditorFor(e => e.Genre)</td>
+        <td>@Html.ValidationMessageFor(e => e.Genre)</td>
+    </tr>
+
+    <tr>
+        <td>@Html.LabelFor(e => e.Price)</td>
+        <td>@Html.EditorFor(e => e.Price)</td>
+        <td>@Html.ValidationMessageFor(e => e.Price)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Rating)</td>
+        <td>@Html.EditorFor(e => e.Rating)</td>
+        <td>@Html.ValidationMessageFor(e => e.Rating)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Save" /></td>
+    </tr>
+
+</table>}

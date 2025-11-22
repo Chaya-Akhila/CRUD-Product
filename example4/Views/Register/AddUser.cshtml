@@ -1,0 +1,46 @@
+﻿@model example4.Models.RegisterModel
+    @using (Html.BeginForm())
+            {
+                <table>
+                    <tr>
+                        <td>@Html.LabelFor(e=>e.Username)</td>
+                        <td>@Html.EditorFor(e=>e.Username)</td>
+                        <td>@Html.ValidationMessageFor(e=>e.Username)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e=>e.Password)</td>
+                        <td>@Html.PasswordFor(e=>e.Password)</td>
+                        <td>@Html.ValidationMessageFor(e=>e.Password)</td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e=>e.City)</td>
+                        <td>@Html.DropDownListFor(e=>e.City,new List<SelectListItem>()
+                            {
+                            new SelectListItem(){Text="Hyderabad",Value="Hyderabad",Selected=true},
+                            new SelectListItem(){Text="Chennai",Value="Chennai"},
+                            new SelectListItem(){Text="Vizag",Value="Vizag"},
+                            new SelectListItem(){Text="Vijayawada",Value="Vijayawada"},
+                            new SelectListItem(){Text="Mumbai",Value="Mumbai"},
+                            })
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>@Html.LabelFor(e=>e.Gender)</td> 
+                        <td>
+                            @Html.RadioButtonFor(e => e.Gender, "Male")Male
+                            @Html.RadioButtonFor(e => e.Gender, "Female")Female
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>@Html.Label("Hobbies")</td>
+                        <td>
+                            @Html.CheckBoxFor(e=>e.Chat,false)Chat
+                            @Html.CheckBoxFor(e=>e.Movies,false)Movies
+                            @Html.CheckBoxFor(e=>e.Sports,false)Sports
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="save" /></td>
+                    </tr>
+                </table>
+            }

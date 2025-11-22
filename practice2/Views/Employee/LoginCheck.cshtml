@@ -1,0 +1,31 @@
+﻿@model practice2.Models.EmpModel
+
+@using (Html.BeginForm())
+{
+    <table>
+        <tr>
+            <td>@Html.LabelFor(e => e.Name)</td>
+            <td>@Html.EditorFor(e => e.Name)</td>
+            <td>@Html.ValidationMessageFor(e => e.Name)</td>
+        </tr>
+        <tr>
+            <td>@Html.LabelFor(e => e.Password)</td>
+            <td>@Html.PasswordFor(e => e.Password)</td>
+            <td>@Html.ValidationMessageFor(e => e.Password)</td>
+        </tr>
+        <tr>
+            <td>
+            <input type="submit" value="Login" />
+                </td>
+
+        </tr>
+        </table>
+    <p>
+        Dont't have an Account?
+        @Html.ActionLink("Sign Up", "AddEmployee", "Employee", null, new { @class = "btn btn-primary" })
+
+    </p>
+}
+
+
+

@@ -1,0 +1,37 @@
+﻿@model WebApplicationexample9.Models.Movie
+@{
+    ViewBag.Title = "Create";
+}
+@using (Html.BeginForm())
+            {
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.id)</td>
+        <td>@Html.EditorFor(e => e.id)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.title)</td>
+        <td>@Html.EditorFor(e => e.title)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.releasedate)</td>
+        <td>@Html.EditorFor(e => e.releasedate)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.genre)</td>
+        <td>@Html.EditorFor(e => e.genre)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.price)</td>
+        <td>@Html.EditorFor(e => e.price)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.rating)</td>
+        <td>@Html.EditorFor(e => e.rating)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="save" /></td>
+    </tr>
+</table>
+            }
+

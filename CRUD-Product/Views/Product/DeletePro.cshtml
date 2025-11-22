@@ -1,0 +1,43 @@
+﻿@model CRUD_Product.Models.ProModel
+
+<h2>DeleteProduct</h2>
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.LabelFor(e => e.Pid)</td>
+        <td>@Html.EditorFor(e => e.Pid)</td>
+        <td>@Html.ValidationMessageFor(e => e.Pid)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Pname)</td>
+        <td>@Html.EditorFor(e => e.Pname)</td>
+        <td>@Html.ValidationMessageFor(e => e.Pname)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Price)</td>
+        <td>@Html.EditorFor(e => e.Price)</td>
+        <td>@Html.ValidationMessageFor(e => e.Price)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Rating)</td>
+        <td>@Html.EditorFor(e => e.Rating)</td>
+        <td>@Html.ValidationMessageFor(e => e.Rating)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Mfgplace)</td>
+        <td>@Html.EditorFor(e => e.Mfgplace)</td>
+        <td>@Html.ValidationMessageFor(e => e.Mfgplace)</td>
+    </tr>
+    <tr>
+        <td>@Html.LabelFor(e => e.Mfgdate)</td>
+        <td>@Html.EditorFor(e => e.Mfgdate)</td>
+        <td>@Html.ValidationMessageFor(e => e.Mfgdate)</td>
+    </tr>
+    <tr>
+        <td><input type="submit" value="Save" /></td>
+    </tr>
+</table>}
+<span>@ViewBag.Msg</span>
+

@@ -1,0 +1,42 @@
+﻿
+@{
+    ViewBag.Title = "Calculate";
+}
+
+<h2>Calculate</h2>
+@model WebApplicationlabexercise4_1.Models.Stu
+
+@using (Html.BeginForm())
+{
+<table>
+    <tr>
+        <td>@Html.Label("Enter Student No")</td>
+        <td>@Html.TextBoxFor(m => m.StudentNo)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Enter Student Name")</td>
+        <td>@Html.TextBoxFor(m => m.StudentName)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Enter Marks1")</td>
+        <td>@Html.TextBoxFor(m => m.Marks1)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Enter Marks2")</td>
+        <td>@Html.TextBoxFor(m => m.Marks2)</td>
+    </tr>
+    <tr>
+        <td>@Html.Label("Enter Marks3")</td>
+        <td>@Html.TextBoxFor(m => m.Marks3)</td>
+    </tr>
+    <tr>
+        <td>
+            <input type="submit" value="CALCULATE TOTAL" />
+        </td>
+    </tr>
+</table>}
+
+@if (Model != null && Model.Total > 0)
+{
+<h3>Total is: @Model.Total</h3>
+                <h3>Percentage is: @Model.Percentage %</h3>}

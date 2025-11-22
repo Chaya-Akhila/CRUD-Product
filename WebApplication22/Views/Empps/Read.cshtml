@@ -1,0 +1,51 @@
+﻿@model IEnumerable<WebApplication22.Models.Empp>
+
+<p>
+    @Html.ActionLink("Create New", "create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Eno)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Ename)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.job)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.salary)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.deptno)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.Eno)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Ename)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.job)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.salary)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.deptno)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Update", new {  id=item.Eno }) |
+           
+            @Html.ActionLink("Delete", "Delete", new {  id=item.Eno})
+        </td>
+    </tr>
+}
+
+</table>
